@@ -1,0 +1,146 @@
+@charset "UTF-8";
+.payment-card {
+    margin-top: 50px;
+    padding: 40px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #162042, #1f2d5c);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.payment-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+    color: white;
+}
+
+.payment-subtitle {
+    text-align: center;
+    color: #d8ddff;
+    margin-bottom: 30px;
+}
+
+.payment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.payment-method {
+    background: rgba(255,255,255,0.06);
+    padding: 25px;
+    border-radius: 20px;
+    border-left: 4px solid #6f61ff;
+}
+
+.payment-method h4 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.payment-method p {
+    color: #d8ddff;
+}
+
+.qr-image {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 18px;
+}
+
+
+
+
+
+
+
+.important-notice-container{
+    margin-top: 35px;
+    border-radius: 24px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(145deg,
+        rgba(16,22,43,0.98),
+        rgba(25,32,58,0.98));
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+        0 20px 45px rgba(0,0,0,0.35),
+        0 0 30px rgba(255,61,61,0.08);
+
+    animation: noticePulse 2.5s infinite alternate;
+}
+
+.notice-top{
+    padding: 18px;
+
+    background:
+        linear-gradient(90deg,
+        #ff3d3d,
+        #ff6b6b);
+
+    color: white;
+
+    font-size: 1.1rem;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+.notice-body{
+    padding: 28px;
+}
+
+.notice-body p{
+    color: #f5f7ff;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.payment-highlight{
+    margin-top: 25px;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    background:
+        linear-gradient(
+        rgba(0,229,255,0.08),
+        rgba(111,97,255,0.08));
+
+    border: 1px solid rgba(0,229,255,0.18);
+
+    color: white;
+
+    line-height: 1.9;
+
+    box-shadow:
+        0 0 20px rgba(0,229,255,0.08);
+}
+
+.payment-highlight strong{
+    color: #00e5ff;
+}
+
+@keyframes noticePulse{
+
+    from{
+        box-shadow:
+            0 20px 45px rgba(0,0,0,0.35),
+            0 0 15px rgba(255,61,61,0.06);
+    }
+
+    to{
+        box-shadow:
+            0 24px 55px rgba(0,0,0,0.42),
+            0 0 35px rgba(255,61,61,0.18);
+    }
+}
